@@ -63,7 +63,35 @@
 .intro-copy{position:relative;max-width:1200px;margin:10px auto 0;padding:26px clamp(18px,4vw,54px);background:rgba(10,35,25,.58);border:1px solid rgba(244,235,201,.48);border-radius:22px;box-shadow:0 14px 42px rgba(0,12,7,.34),inset 0 1px 0 rgba(255,255,255,.16)}
 .intro-copy .smallcap{margin-bottom:12px}
 .intro-copy p{max-width:none;margin:0 auto;color:#fffdf2;text-shadow:0 1px 3px rgba(5,18,12,.98),0 3px 14px rgba(5,18,12,.92),0 0 26px rgba(5,18,12,.3)}
-@media(max-width:600px){.intro-copy{margin-top:8px;padding:20px 16px;background:rgba(10,35,25,.62);border-radius:18px}.intro-copy .smallcap{margin-bottom:8px}}</style></head>
+@media(max-width:600px){.intro-copy{margin-top:8px;padding:20px 16px;background:rgba(10,35,25,.62);border-radius:18px}.intro-copy .smallcap{margin-bottom:8px}}@media(max-width:600px){
+.hero{height:min(92svh,800px);min-height:650px;max-height:none;background-position:58% center}
+.hero-copy{left:22px;right:22px;top:47%;transform:translateY(-35%)}
+.overline{font-size:15px;line-height:1.4;letter-spacing:.14em}
+.hero h1{font-size:clamp(58px,15vw,74px);line-height:.9;margin:18px 0 22px}
+.hero-copy p{font-size:23px;line-height:1.45;max-width:32ch}
+.hero-cta{font-size:21px;line-height:1.2;padding:11px 16px;gap:10px;margin-top:24px}
+.intro{padding:54px 16px 58px}
+.intro-copy{padding:22px 18px}
+.intro-copy .smallcap{font-size:22px;line-height:1.3}
+.intro-copy p{font-size:23px;line-height:1.48}
+.intro-copy p+p{margin-top:11px}
+.form-section{padding:72px 14px 76px;background-attachment:scroll}
+.section-title{margin-bottom:30px}
+.section-title .smallcap{font-size:20px;letter-spacing:.07em;line-height:1.35}
+.section-title h2{font-size:56px;margin:10px 0}
+.section-title p{font-size:22px;line-height:1.5}
+.letter{padding:28px 20px}
+.form-intro{font-size:24px;line-height:1.5;margin-bottom:24px}
+.field{margin-bottom:28px}
+.field label{font-size:20px;line-height:1.4;margin-bottom:10px}
+.field small{font-size:21px;line-height:1.48;margin-bottom:10px}
+.field input,.field textarea{font-size:22px;line-height:1.5;padding:12px 8px}
+.field textarea{min-height:210px}
+.consent{font-size:17px;line-height:1.48;gap:12px}
+.send{padding:17px 18px;font-size:17px}
+.foot{font-size:14px;gap:8px}
+.foot span:last-child{font-size:17px;line-height:1.4}
+}</style></head>
 <body>
 <header class="hero"><nav class="nav"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 32V16M18 23c-6 0-10-4-11-10 6 0 10 4 11 10ZM18 18c6 0 10-4 11-10-6 0-10 4-11 10ZM18 14c-4-2-5-6-4-10 4 2 5 6 4 10ZM18 32h7M18 32h-7"/></svg></span><span>Hồi đáp của Mori</span></div><span class="nav-note">Thân mến vô cùng, rất mong thư bạn.</span></nav><div class="hero-copy"><div class="overline">Hộp thư mở · Mori đang lắng nghe</div><h1>Gửi một lá thư<span>cho <em>Mori</em></span></h1><p>“Có những điều chỉ cần được nói ra, đã nhẹ đi một chút.”</p><a class="hero-cta" href="#viet-thu">Viết điều bạn đang giữ trong lòng <b>↓</b></a></div></header>
 <section class="intro"><div class="intro-mark" aria-hidden="true"><svg viewBox="0 0 32 36"><path d="M16 31V15M16 22c-5 0-8-3-9-8 5 0 8 3 9 8ZM16 18c5 0 8-3 9-8-5 0-8 3-9 8ZM16 14c-4-2-5-5-4-9 4 2 5 5 4 9ZM16 31h8M16 31H8"/></svg></div><div class="intro-copy"><div class="smallcap">Một lời chào từ Mori</div><p>Chào bạn thân mến, mình là Mori.<br>
@@ -73,11 +101,11 @@ Mình sẽ đọc thật kỹ từng lá thư, viết thư hồi đáp và đọ
 <main id="viet-thu" class="form-section"><div class="section-title"><div class="smallcap">Một trang giấy dành riêng cho bạn</div><h2>Viết thư cho Mori</h2><p>Ngắn một chút cũng được, dài một chút cũng tốt. Bạn cứ viết theo cách của mình, Mori sẽ đọc thật chậm, thật kỹ.</p></div>
 <form class="letter" id="letter-form" action="https://docs.google.com/forms/d/e/1FAIpQLSdKnckW7JA6-V9en-M61xCr2yT2_Obkc9iVhhjoIlXq-tFGmg/formResponse" method="post" target="google-form-response"><div class="letter-inner" id="form-content">
 <div class="field"><label for="name">Mình nên gọi bạn bằng cái tên nào? <span>*</span></label><small>Tên thật hay biệt danh đều được, miễn là cái tên ấy làm bạn thoải mái khi được gọi, Mori sẽ gọi bạn như vậy khi đọc thư hồi đáp trong video nhé.</small><input id="name" name="entry.451247881" required maxlength="100" placeholder="Tên bạn muốn Mori gọi"></div>
-<div class="field"><label for="letter-text">Lá thư bạn gửi Mori. <span>*</span></label><small>Ngắn một chút cũng được, dài một chút cũng tốt, rất mong bạn có thể dịu dàng hơn với lòng mình, và hãy kể câu chuyện của bạn cho Mori nghe nào.</small><textarea id="letter-text" name="entry.1089164930" required maxlength="10000" placeholder="Mình muốn viết những điều này đã lâu." rows="8"></textarea></div>
+<div class="field"><label for="letter-text">Lá thư bạn gửi Mori. <span>*</span></label><small>Ngắn một chút cũng được, dài một chút cũng tốt, rất mong bạn có thể dịu dàng hơn với lòng mình, và hãy kể câu chuyện của bạn cho Mori nghe nào.</small><textarea id="letter-text" name="entry.1089164930" required maxlength="10000" placeholder="Mình muốn viết những điều này đã lâu..." rows="8"></textarea></div>
 <label class="consent"><input type="checkbox" required><span>Khi gửi thư, bạn đồng ý để Mori đọc thư trong video. Vui lòng chỉ chia sẻ những điều bạn sẵn lòng công khai.</span></label>
 <button class="send" type="submit">Gửi lá thư <span>↗</span></button></div><div class="thanks" id="thanks" hidden>Cảm ơn bạn thân mến đã dành thời gian viết thư cho Mori.<br><br>Mong rằng mỗi chúng ta đều sẽ cảm nhận được những góc cạnh dịu dàng của thế giới.<br><br>♡</div></form></main>
 <section class="closing"><p>Cảm ơn bạn thân mến đã dành thời gian viết thư cho Mori.
-Mong rằng mỗi chúng ta đều sẽ cảm nhận được những góc cạnh dịu dàng của thế giới.</p><small>Hồi đáp của Mori · một góc nhỏ giữa rừng xanh</small></section><footer class="foot"><span>HỒI ĐÁP CỦA MORI</span><span>Khu rừng ấy ôm lấy nỗi niềm giấu kín nhé.</span></footer>
+Mong rằng mỗi chúng ta đều sẽ cảm nhận được những góc cạnh dịu dàng của thế giới.</p><small>Hồi đáp của Mori · một góc nhỏ giữa rừng xanh</small></section><footer class="foot"><span>HỒI ĐÁP CỦA MORI</span><span>Khu rừng ấy ôm lấy nỗi niềm giấu kín.</span></footer>
 <iframe name="google-form-response" title="Gửi thư đến hộp thư Mori" hidden></iframe>
 <script>
 const letterForm=document.getElementById('letter-form');
