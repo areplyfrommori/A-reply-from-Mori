@@ -91,6 +91,31 @@
 .send{padding:17px 18px;font-size:17px}
 .foot{font-size:14px;gap:8px}
 .foot span:last-child{font-size:17px;line-height:1.4}
+}@media(max-width:600px){
+html{background:#173c30}
+body{position:relative;isolation:isolate;background:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url('mori-forest.png') 58% center/cover no-repeat;transform:translateZ(0)}
+.hero{background:none}
+.intro{background:transparent}
+.form-section{background:linear-gradient(180deg,rgba(18,43,31,.16),rgba(14,37,27,.34));background-attachment:scroll}
+.closing{background:rgba(23,60,48,.92)}
+}@media(max-width:600px){
+.hero{height:min(92svh,800px);min-height:650px;max-height:none;display:flex;flex-direction:column;justify-content:center;padding:125px 22px 58px;background-position:58% center}
+.nav{padding:18px 18px;font-size:14px;gap:12px;align-items:flex-start}
+.brand{gap:8px;max-width:47%;align-items:flex-start}
+.brand-mark{width:27px;height:32px;flex:none}
+.brand-mark svg{width:26px;height:30px}
+.brand span:last-child{font-size:14px;line-height:1.35;letter-spacing:.035em}
+.nav-note{max-width:47%;font-size:14px;line-height:1.35;letter-spacing:.035em}
+.hero-copy{position:relative;left:auto;right:auto;top:auto;transform:none;width:100%;max-width:600px;margin:0 auto}
+.overline{font-size:14px;line-height:1.4;letter-spacing:.12em}
+.hero h1{font-size:clamp(58px,15vw,74px);line-height:.9;margin:18px 0 22px}
+.hero-copy p{font-size:23px;line-height:1.45;max-width:32ch}
+.hero-cta{font-size:21px;line-height:1.2;padding:11px 16px;gap:10px;margin-top:24px;max-width:100%}
+}@media(max-width:600px){
+.foot{align-items:center;text-align:center}
+.foot>span{display:block;width:100%;text-align:center}
+.foot span:last-child{max-width:34ch;margin-inline:auto}
 }</style></head>
 <body>
 <header class="hero"><nav class="nav"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 32V16M18 23c-6 0-10-4-11-10 6 0 10 4 11 10ZM18 18c6 0 10-4 11-10-6 0-10 4-11 10ZM18 14c-4-2-5-6-4-10 4 2 5 6 4 10ZM18 32h7M18 32h-7"/></svg></span><span>Hồi đáp của Mori</span></div><span class="nav-note">Thân mến vô cùng, rất mong thư bạn.</span></nav><div class="hero-copy"><div class="overline">Hộp thư mở · Mori đang lắng nghe</div><h1>Gửi một lá thư<span>cho <em>Mori</em></span></h1><p>“Có những điều chỉ cần được nói ra, đã nhẹ đi một chút.”</p><a class="hero-cta" href="#viet-thu">Viết điều bạn đang giữ trong lòng <b>↓</b></a></div></header>
