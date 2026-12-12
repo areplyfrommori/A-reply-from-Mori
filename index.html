@@ -122,14 +122,24 @@ body::before{transform:translate3d(0,0,0);will-change:transform;backface-visibil
 .hero{height:auto;min-height:max(960px,100svh);justify-content:flex-start;padding:calc(160px + env(safe-area-inset-top)) 22px 42px}
 .hero-copy{flex:1;min-height:calc(100svh - 202px);display:flex;flex-direction:column}
 .hero h1{margin-top:22px;margin-bottom:20px}
-.hero-copy p{margin-top:auto;max-width:32ch}
+.hero-copy p{margin-top:clamp(180px,25vh,230px);max-width:32ch}
 .hero-cta{align-self:flex-start;margin-top:20px}
 }
 @media(min-width:601px){
 .foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
 .foot>span:first-child{text-align:left}
 .foot>span:last-child{justify-self:end;max-width:40ch;text-align:right}
-}</style></head>
+}
+@media(max-width:600px){
+:root{--mobile-scene-height:max(960px,100svh)}
+body::before{display:none}
+.hero{background-color:#1d3428;background-image:url('mori-forest.png');background-size:auto var(--mobile-scene-height);background-position:center top;background-repeat:no-repeat}
+.hero:before{background:linear-gradient(90deg,rgba(8,24,18,.68),rgba(8,24,18,.24) 58%,rgba(8,24,18,.05)),rgba(8,24,18,.16)}
+.intro{background-color:transparent;background-image:url('mori-forest.png');background-size:auto var(--mobile-scene-height);background-position:center calc(0px - var(--mobile-scene-height));background-repeat:no-repeat}
+.intro:before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,24,18,.68),rgba(8,24,18,.24) 58%,rgba(8,24,18,.05)),rgba(8,24,18,.16)}
+.intro-mark,.intro-copy{z-index:1}
+}
+</style></head>
 <body>
 <header class="hero"><nav class="nav"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 32V16M18 23c-6 0-10-4-11-10 6 0 10 4 11 10ZM18 18c6 0 10-4 11-10-6 0-10 4-11 10ZM18 14c-4-2-5-6-4-10 4 2 5 6 4 10ZM18 32h7M18 32h-7"/></svg></span><span>Hồi đáp của Mori</span></div><span class="nav-note">Thân mến vô cùng, rất mong thư bạn.</span></nav><div class="hero-copy"><div class="overline">Hộp thư mở · Mori đang lắng nghe</div><h1>Gửi một lá thư<span>cho <em>Mori</em></span></h1><p>“Có những điều chỉ cần được nói ra, đã nhẹ đi một chút.”</p><a class="hero-cta" href="#viet-thu">Viết điều bạn đang giữ trong lòng <b>↓</b></a></div></header>
 <section class="intro"><div class="intro-mark" aria-hidden="true"><svg viewBox="0 0 32 36"><path d="M16 31V15M16 22c-5 0-8-3-9-8 5 0 8 3 9 8ZM16 18c5 0 8-3 9-8-5 0-8 3-9 8ZM16 14c-4-2-5-5-4-9 4 2 5 5 4 9ZM16 31h8M16 31H8"/></svg></div><div class="intro-copy"><div class="smallcap">Lời chào từ Mori nhé</div><p>Chào bạn thân mến, mình là Mori.<br>
