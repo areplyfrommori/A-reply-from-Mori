@@ -44,15 +44,18 @@
 Nếu bạn có điều gì trong lòng muốn nói ra, một nỗi buồn, một niềm vui, hay một nỗi niềm chưa biết nên giãi bày thế nào, cứ viết thư gửi cho Mori nhé, mình rất mong có cơ hội được lắng nghe bạn.<br>
 Mình sẽ đọc thật kỹ từng lá thư, viết thư hồi đáp và đọc lên trong video. Một ghi chú nhỏ là nếu gửi thư đến đây, nghĩa là bạn đồng ý để thư của mình xuất hiện trong video của Mori rồi nhé, Mori sẽ đọc thật kỹ từng lá thư để viết lời hồi đáp, cho nên nếu bạn thân mến chưa thấy lá thư của mình, hãy cho Mori thêm một chút thời gian nhé!</p></section>
 <main id="viet-thu" class="form-section"><div class="section-title"><div class="smallcap">Một trang giấy dành riêng cho bạn</div><h2>Viết thư cho Mori</h2><p>Ngắn một chút cũng được, dài một chút cũng tốt. Bạn cứ viết theo cách của mình, Mori sẽ đọc thật chậm, thật kỹ.</p></div>
-<form class="letter" id="letter-form"><div class="letter-inner" id="form-content">
-<div class="field"><label for="name">Mình nên gọi bạn bằng cái tên nào? <span>*</span></label><small>Tên thật hay biệt danh đều được, miễn là cái tên ấy làm bạn thoải mái khi được gọi, Mori sẽ gọi bạn như vậy khi đọc thư hồi đáp trong video nhé.</small><input id="name" name="name" required maxlength="100" placeholder="Tên bạn muốn Mori gọi"></div>
-<div class="field"><label for="letter-text">Lá thư bạn gửi Mori. <span>*</span></label><small>Ngắn một chút cũng được, dài một chút cũng tốt, rất mong bạn có thể dịu dàng hơn với lòng mình, và hãy kể câu chuyện của bạn cho Mori nghe nào.</small><textarea id="letter-text" name="letter" required maxlength="10000" placeholder="Mình không biết phải bắt đầu từ đâu..." rows="8"></textarea></div>
+<form class="letter" id="letter-form" action="https://docs.google.com/forms/d/e/1FAIpQLSdKnckW7JA6-V9en-M61xCr2yT2_Obkc9iVhhjoIlXq-tFGmg/formResponse" method="post" target="google-form-response"><div class="letter-inner" id="form-content">
+<div class="field"><label for="name">Mình nên gọi bạn bằng cái tên nào? <span>*</span></label><small>Tên thật hay biệt danh đều được, miễn là cái tên ấy làm bạn thoải mái khi được gọi, Mori sẽ gọi bạn như vậy khi đọc thư hồi đáp trong video nhé.</small><input id="name" name="entry.451247881" required maxlength="100" placeholder="Tên bạn muốn Mori gọi"></div>
+<div class="field"><label for="letter-text">Lá thư bạn gửi Mori. <span>*</span></label><small>Ngắn một chút cũng được, dài một chút cũng tốt, rất mong bạn có thể dịu dàng hơn với lòng mình, và hãy kể câu chuyện của bạn cho Mori nghe nào.</small><textarea id="letter-text" name="entry.1089164930" required maxlength="10000" placeholder="Mình không biết phải bắt đầu từ đâu..." rows="8"></textarea></div>
 <label class="consent"><input type="checkbox" required><span>Khi gửi thư, bạn đồng ý để Mori đọc thư trong video. Vui lòng chỉ chia sẻ những điều bạn sẵn lòng công khai.</span></label>
 <button class="send" type="submit">Gửi lá thư <span>↗</span></button></div><div class="thanks" id="thanks" hidden>Cảm ơn bạn thân mến đã dành thời gian viết thư cho Mori.<br><br>Mong rằng mỗi chúng ta đều sẽ cảm nhận được những góc cạnh dịu dàng của thế giới.<br><br>♡</div></form></main>
 <section class="closing"><p>Cảm ơn bạn thân mến đã dành thời gian viết thư cho Mori.
 Mong rằng mỗi chúng ta đều sẽ cảm nhận được những góc cạnh dịu dàng của thế giới.</p><small>Hồi đáp của Mori · một góc nhỏ giữa rừng xanh</small></section><footer class="foot"><span>HỒI ĐÁP CỦA MORI</span><span>Ở đây, những tâm sự được lắng nghe.</span></footer>
+<iframe name="google-form-response" title="Gửi thư đến hộp thư Mori" hidden></iframe>
 <script>
-// The page is ready to connect to a submission endpoint. It does not claim success
-// or discard the letter until the form's Google entry IDs / backend are configured.
-document.getElementById('letter-form').addEventListener('submit',function(e){e.preventDefault();alert('Giao diện đã sẵn sàng. Cần nối điểm nhận thư trước khi bật gửi để thư được chuyển tới hộp thư của Mori.');});
+const letterForm=document.getElementById('letter-form');
+const responseFrame=document.querySelector('iframe[name="google-form-response"]');
+let waitingForGoogle=false;
+letterForm.addEventListener('submit',function(){waitingForGoogle=true;document.querySelector('.send').disabled=true;});
+responseFrame.addEventListener('load',function(){if(!waitingForGoogle)return;waitingForGoogle=false;document.getElementById('form-content').hidden=true;document.getElementById('thanks').hidden=false;});
 </script></body></html>
