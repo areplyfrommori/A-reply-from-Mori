@@ -203,7 +203,7 @@ letterForm.addEventListener('submit',function(){waitingForGoogle=true;document.q
 responseFrame.addEventListener('load',function(){if(!waitingForGoogle)return;waitingForGoogle=false;document.getElementById('form-content').hidden=true;document.getElementById('thanks').hidden=false;});
 </script><audio id="bg-music" src="mori-music.mp3" loop preload="auto"></audio><button class="music-btn" id="music-btn" type="button" aria-label="Bật hoặc tắt nhạc nền">♪</button>
 <script>
-(function(){var a=document.getElementById('bg-music'),b=document.getElementById('music-btn');a.volume=0.12;
+(function(){var a=document.getElementById('bg-music'),b=document.getElementById('music-btn');a.volume=0.36;
 function play(){a.play().then(function(){b.classList.add('playing');b.textContent='♫';}).catch(function(){});}
 function start(){if(a.paused)play();}
 play();
