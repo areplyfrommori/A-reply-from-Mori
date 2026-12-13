@@ -179,7 +179,55 @@ body::before{display:block;background:url('mori-forest.png') 58% center/cover no
 .closing p{font-size:28px}
 .closing small,.foot{font-size:17px}
 }
-</style></head>
+</style>
+/* Video-inspired forest-glass visual pass: consistent scenery, calm type, and balanced spacing. */
+<style id="forest-glass-theme">
+:root{--forest:#173c30;--cream:#f5f1e6;--gold:#e3cc8b}
+html{scroll-behavior:smooth}
+body{position:relative;isolation:isolate;background:#132e24;color:#f5f1e6}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:url("mori-forest.png") center 48%/cover no-repeat}
+.hero{background:transparent}
+.hero:before{background:linear-gradient(90deg,rgba(8,24,18,.58),rgba(8,24,18,.18) 62%,rgba(8,24,18,.05)),linear-gradient(0deg,rgba(8,24,18,.38),transparent 62%)}
+.nav{font-family:"Cormorant Garamond",serif;letter-spacing:.06em;text-transform:none}
+.nav-note{color:#f4edda}
+.hero-copy{max-width:700px}
+.hero h1{line-height:.9}
+.hero-copy p{max-width:570px}
+.intro{background:transparent;padding-top:66px;padding-bottom:68px}
+.intro-copy{max-width:1120px;background:rgba(12,39,29,.48);border-color:rgba(245,239,214,.48);box-shadow:0 18px 55px rgba(4,16,10,.24),inset 0 1px 0 rgba(255,255,255,.17);backdrop-filter:blur(10px) saturate(1.12);-webkit-backdrop-filter:blur(10px) saturate(1.12)}
+.intro-copy .smallcap{margin-bottom:16px}
+.intro-copy p{line-height:1.58}
+.form-section{background:transparent;padding-top:86px;padding-bottom:96px}
+.section-title{margin-bottom:34px}
+.section-title .smallcap{color:#f0dda0}
+.section-title h2{margin:12px 0}
+.section-title p{max-width:760px}
+.letter{background:rgba(12,38,28,.48);border:1px solid rgba(245,239,214,.55);border-radius:22px;backdrop-filter:blur(12px) saturate(1.12);-webkit-backdrop-filter:blur(12px) saturate(1.12);box-shadow:0 22px 70px rgba(3,14,9,.32),inset 0 1px 0 rgba(255,255,255,.16)}
+.letter:before{inset:9px;border-color:rgba(245,239,214,.3);border-radius:15px}
+.form-intro,.field label,.field small,.consent{color:#fffdf2}
+.field input,.field textarea{background:rgba(7,25,18,.27)}
+.send{border-radius:999px;background:rgba(22,62,45,.88)}
+.closing{background:rgba(13,42,31,.7);border-top:1px solid rgba(242,231,196,.28);border-bottom:1px solid rgba(242,231,196,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.foot{background:rgba(10,33,25,.88)}
+@media(max-width:600px){
+ body::before{background-position:58% center;background-size:cover;transform:none;will-change:auto}
+ .hero{height:auto;min-height:100svh;max-height:none;padding:calc(112px + env(safe-area-inset-top)) 22px 56px;justify-content:center;background:none}
+ .hero-copy{position:relative;left:auto;right:auto;top:auto;transform:none;width:100%;margin:0}
+ .hero-copy p{margin-top:0!important;max-width:34ch;font-size:25px;line-height:1.48}
+ .hero h1{font-size:clamp(58px,15vw,78px);line-height:.92;margin:18px 0 22px}
+ .hero-cta{margin-top:23px}
+ .intro{padding:48px 15px 54px}
+ .intro-copy{margin-top:9px;padding:22px 18px;border-radius:20px;background:rgba(10,35,25,.52)}
+ .intro-copy .smallcap{font-size:23px;margin-bottom:12px}
+ .intro-copy p{font-size:24px;line-height:1.5}
+ .form-section{padding:62px 14px 70px;background:transparent}
+ .letter{background:rgba(10,35,25,.55);padding:27px 19px;border-radius:20px}
+ .letter:before{inset:7px;border-radius:14px}
+ .closing{background:rgba(13,42,31,.65)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-cta,.send{transition:none}}
+</style>
+</head>
 <body>
 <header class="hero"><nav class="nav"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 32V16M18 23c-6 0-10-4-11-10 6 0 10 4 11 10ZM18 18c6 0 10-4 11-10-6 0-10 4-11 10ZM18 14c-4-2-5-6-4-10 4 2 5 6 4 10ZM18 32h7M18 32h-7"/></svg></span><span>Hồi đáp của Mori</span></div><span class="nav-note">Thân mến vô cùng, rất mong thư bạn.</span></nav><div class="hero-copy"><div class="overline">Hộp thư mở · Mori đang lắng nghe</div><h1>Gửi một lá thư<span>cho <em>Mori</em></span></h1><p>“Có những điều chỉ cần được nói ra, đã nhẹ đi một chút.”</p><a class="hero-cta" href="#viet-thu">Viết điều bạn đang giữ trong lòng <b>↓</b></a></div></header>
 <section class="intro"><div class="intro-mark" aria-hidden="true"><svg viewBox="0 0 32 36"><path d="M16 31V15M16 22c-5 0-8-3-9-8 5 0 8 3 9 8ZM16 18c5 0 8-3 9-8-5 0-8 3-9 8ZM16 14c-4-2-5-5-4-9 4 2 5 5 4 9ZM16 31h8M16 31H8"/></svg></div><div class="intro-copy"><div class="smallcap">Lời chào từ Mori nhé</div><p>Chào bạn thân mến, mình là Mori.<br>
