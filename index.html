@@ -259,10 +259,17 @@ body::before{background:url("mori-forest.png") center 48%/cover no-repeat}
  .letter:before{border-radius:0}
 }
 </style>
+<style id="greeting-glass-and-laptop-image">
+/* Wide background for laptop; preserve the original portrait image on phones. */
+@media(min-width:601px){body::before{background-image:url("mori-forest-laptop.jpg");background-position:center center;background-size:cover}}
+@media(max-width:600px){body::before{background-image:url("mori-forest.png");background-position:58% center;background-size:cover}}
+.intro-copy{max-width:1220px;padding:clamp(22px,3vw,42px) clamp(20px,4vw,58px);background:rgba(9,31,23,.22);border:1px solid rgba(245,239,214,.28);border-radius:18px;box-shadow:0 12px 36px rgba(4,18,12,.16),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(5px) saturate(1.06);-webkit-backdrop-filter:blur(5px) saturate(1.06)}
+@media(max-width:600px){.intro-copy{padding:22px 17px;background:rgba(9,31,23,.24);border-color:rgba(245,239,214,.25);border-radius:16px}}
+</style>
 </head>
 <body>
 <header class="hero"><nav class="nav"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 32V16M18 23c-6 0-10-4-11-10 6 0 10 4 11 10ZM18 18c6 0 10-4 11-10-6 0-10 4-11 10ZM18 14c-4-2-5-6-4-10 4 2 5 6 4 10ZM18 32h7M18 32h-7"/></svg></span><span>Hồi đáp của Mori</span></div><span class="nav-note">Thân mến vô cùng, rất mong thư bạn.</span></nav><div class="hero-copy"><div class="overline">Hộp thư mở · Mori đang lắng nghe</div><h1>Gửi một lá thư<span>cho <em>Mori</em></span></h1><p>“Có những điều chỉ cần được nói ra, đã nhẹ đi một chút.”</p><a class="hero-cta" href="#viet-thu">Viết điều bạn đang giữ trong lòng <b>↓</b></a></div></header>
-<section class="intro"><div class="intro-mark" aria-hidden="true"><svg viewBox="0 0 32 36"><path d="M16 31V15M16 22c-5 0-8-3-9-8 5 0 8 3 9 8ZM16 18c5 0 8-3 9-8-5 0-8 3-9 8ZM16 14c-4-2-5-5-4-9 4 2 5 5 4 9ZM16 31h8M16 31H8"/></svg></div><div class="intro-copy"><div class="smallcap">Lời chào từ Mori nhé</div><p>Chào bạn thân mến, mình là Mori.<br>
+<section class="intro"><div class="intro-mark" aria-hidden="true"><svg viewBox="0 0 32 36"><path d="M16 31V15M16 22c-5 0-8-3-9-8 5 0 8 3 9 8ZM16 18c5 0 8-3 9-8-5 0-8 3-9 8ZM16 14c-4-2-5-5-4-9 4 2 5 5 4 9ZM16 31h8M16 31H8"/></svg></div><div class="intro-copy"><div class="smallcap">Lời chào từ Mori</div><p>Chào bạn thân mến, mình là Mori.<br>
 Đây là hộp thư đến từ kênh <em>"Hồi đáp của Mori".</em><br>
 Nếu bạn có điều gì trong lòng muốn nói ra, một nỗi buồn, một niềm vui, hay một nỗi niềm chưa biết nên giãi bày thế nào, cứ viết thư gửi cho Mori nhé, mình rất mong có cơ hội được lắng nghe bạn.<br>
 Mình sẽ đọc thật kỹ từng lá thư, viết thư hồi đáp và đọc lên trong video. Một ghi chú nhỏ là nếu gửi thư đến đây, nghĩa là bạn đồng ý để thư của mình xuất hiện trong video của Mori rồi nhé, Mori sẽ đọc thật kỹ từng lá thư để viết lời hồi đáp, cho nên nếu bạn thân mến chưa thấy lá thư của mình, hãy cho Mori thêm một chút thời gian nhé!</p></div></section>
